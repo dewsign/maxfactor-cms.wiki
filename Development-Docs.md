@@ -29,5 +29,8 @@ App\Providers\BroadcastServiceProvider::class, // Uncomment this line
 
 ```sh
 php artisan migrate --seed
+php artisan maxfactor:make:admin
 npm run hot
 ```
+
+Visit `admin.hello-cms.test` and enjoy ...
