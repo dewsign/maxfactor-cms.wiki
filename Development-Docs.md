@@ -4,8 +4,6 @@
 laravel new hello-cms
 cd hello-cms
 composer require maxfactor/cms
-npm install maxfactor-cms --dev
-composer install
 php artisan preset maxfactor
 npm install
 ```
