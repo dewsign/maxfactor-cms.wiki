@@ -28,5 +28,6 @@ App\Providers\BroadcastServiceProvider::class, // Uncomment this line
 ```
 
 ```sh
+php artisan migrate --seed
 npm run hot
 ```
