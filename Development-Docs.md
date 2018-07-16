@@ -17,14 +17,6 @@ BROADCAST_DRIVER=pusher
 # SET PUSHER API DETAILS
 ```
 
-```php
-// config/app.php
-
-...
-App\Providers\BroadcastServiceProvider::class, // Uncomment this line
-...
-```
-
 ```sh
 php artisan migrate --seed
 php artisan maxfactor:make:admin
